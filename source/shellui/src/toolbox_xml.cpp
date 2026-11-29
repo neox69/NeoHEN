@@ -678,7 +678,7 @@ std::string toolbox_val(const char* id, const char* fallback = "0") {
   return v.empty() ? fallback : v;
 }
 
-#ifndef ONION_HIDE_UNTESTED
+/* Shown in every build since 1.0.2: kstuff-dr 1.15 installs fpkg on 13.xx. */
 void append_toolbox_pkg_group(ps5ui::Group& g) {
   g.link("id_game_package_installer", toolbox_i18n::tr("pkg.installer"),
          "PkgInstaller/data/pkginstaller.xml",
@@ -690,7 +690,6 @@ void append_toolbox_pkg_group(ps5ui::Group& g) {
             "Addcontent/data/addcontent.xml",
             toolbox_i18n::tr("pkg.add_content.sub"));
 }
-#endif
 
 void append_toolbox_payloads_group(ps5ui::Group& g) {
   g.link("id_payloads", toolbox_i18n::tr("payloads.link"), "payloads.xml",
@@ -1109,17 +1108,12 @@ void append_toolbox_about_group(ps5ui::Group& g) {
 
 void generate_toolbox_xml(std::string& new_xml) {
   ps5ui::Page page("id_debug_settings", toolbox_i18n::tr("root.title"));
-#ifdef ONION_HIDE_UNTESTED
-  /* PKG installation is untested on 13.42 in NeoHEN: hidden. */
-  page.root_focus("id_group_payloads");
-#else
   page.root_focus("id_group_pkg");
   page.group(
       "id_group_pkg", toolbox_i18n::tr("group.pkg"),
       [](ps5ui::Group& g) { append_toolbox_pkg_group(g); },
       toolbox_i18n::tr("group.pkg.sub"), kIconPkg,
       "id_game_package_installer");
-#endif
 
   page.group(
           "id_group_payloads", toolbox_i18n::tr("group.payloads"),

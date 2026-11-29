@@ -92,7 +92,6 @@ una vez por fallo.
 5. Desactivado u oculto en esta versión (no probado en 13.42)
 ----------------------------------------------------------------
   - Superposición (FPS/CPU/GPU): oculta y forzada a apagada.
-  - Instalación de .pkg desde la Toolbox: oculta.
   - Cargador de SPRX por juego: oculto.
   - app_jailbreak: desactivado. Para activarlo:
       [app_jailbreak]
@@ -101,8 +100,9 @@ una vez por fallo.
       [diagnostics]
       kstuff_tables=true
 
-Para volver a ver la superposición y la instalación de .pkg hay que
-compilar NeoHEN con ONION_HIDE_UNTESTED=OFF.
+Desde la 1.0.2 la instalación de .pkg (Toolbox > Paquetes) está visible:
+el kstuff-dr 1.15 incluido instala fpkg en 12.xx-13.xx. Para volver a
+ver la superposición hay que compilar NeoHEN con ONION_HIDE_UNTESTED=OFF.
 
 
 6. Logs y privacidad

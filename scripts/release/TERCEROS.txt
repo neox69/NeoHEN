@@ -22,12 +22,12 @@ Dentro de NeoHEN.elf, instalados en /data/neohen/payloads
 Inside NeoHEN.elf, installed to /data/neohen/payloads
 ---------------------------------------------------------
 
-ShadowMount+ 1.7beta11         payloads/shadowmountplus.elf
+ShadowMount+ 1.7beta12         payloads/shadowmountplus.elf
   drakmor y colaboradores
   Licencia / License: GPL-3.0
-  Código / Source: https://github.com/drakmor/ShadowMountPlus/tree/1.7beta11
-  Binario / Binary: https://github.com/drakmor/ShadowMountPlus/releases/tag/1.7beta11
-  SHA-256: 08c843018750bef013fe3a4de5f80c5c9738c6c2dafa2406e6b6e68d7585f3da
+  Código / Source: https://github.com/drakmor/ShadowMountPlus/tree/1.7beta12
+  Binario / Binary: https://github.com/drakmor/ShadowMountPlus/releases/tag/1.7beta12
+  SHA-256: 8755172ec9bef1bff5453ea75606e0caf7c41b5963f94f5a1087e7e8c6d9b1bd
 
 ftpsrv v0.21.1                 payloads/ftpsrv.elf
   John Törnblom y colaboradores (ps5-payload-dev)
@@ -50,10 +50,13 @@ de NeoHEN (GPL-3.0). / are part of NeoHEN (GPL-3.0).
 También dentro de NeoHEN.elf / Also inside NeoHEN.elf
 -----------------------------------------------------
 
-kstuff-lite v1.11
-  EchoStretch, sleirsgoevy y colaboradores
-  Código / Source: https://github.com/EchoStretch/kstuff-lite/tree/v1.11
-  Binario / Binary: https://github.com/EchoStretch/kstuff-lite/releases/tag/v1.11
+kstuff-dr 1.15 test3-stable (kstuff-lite + fpkg 12.xx-13.xx)
+  EchoStretch, ArkSama, Drakmor, Fuuko, sleirsgoevy y colaboradores
+  Código / Source: https://github.com/EchoStretch/kstuff-lite
+  Binario / Binary: Discord de Drakmor; copia sin modificar en
+    https://github.com/kagemonster87/kstuff-lite-dr/releases/tag/1.15-Test3
+  SHA-256: 6c3758c2cc84e3aa7e3c41952371fd04e641647d46d03f8d4bea2ab77c16ecf5
+  Versión de pruebas (pre-release).
   Su repositorio no declara una licencia (solo su cargador, de John
   Törnblom, es GPL-3.0 o posterior). Se incluye como lo hacen OnionHEN y
   etaHEN; si sus autores lo piden, se retirará. Lleva dentro BearSSL (MIT)

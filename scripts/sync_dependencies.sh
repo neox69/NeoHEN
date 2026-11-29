@@ -17,8 +17,12 @@ STUB_MISSING=0
 INIT_SUBMODULES=0
 FORCE_DOWNLOAD=0
 
-KSTUFF_VERSION="v1.11"
-KSTUFF_URL="https://github.com/EchoStretch/kstuff-lite/releases/download/${KSTUFF_VERSION}/kstuff.elf"
+# kstuff-dr 1.15 test3-stable (Drakmor/ArkSama/EchoStretch): fpkg on 12.xx-13.xx.
+# Distributed on Drakmor's Discord; this GitHub mirror serves the same bytes
+# (checked against a copy got from Discord links), and the build refuses anything else.
+KSTUFF_VERSION="dr-1.15-test3-stable"
+KSTUFF_URL="https://github.com/kagemonster87/kstuff-lite-dr/releases/download/1.15-Test3/kstuff-1.15-dr-test3-stable.elf"
+KSTUFF_SHA256="6c3758c2cc84e3aa7e3c41952371fd04e641647d46d03f8d4bea2ab77c16ecf5"
 KSTUFF_SOURCE_DIR="${TP}/kstuff-lite"
 # Real release blob is hundreds of KB+; stubs are tiny markers.
 KSTUFF_MIN_BYTES=65536
@@ -165,13 +169,15 @@ sync_kstuff() {
   fi
 
   if [[ "${FROM_SOURCE}" -eq 0 ]]; then
-    log "kstuff: download kstuff-lite ${KSTUFF_VERSION}"
-    if download "${KSTUFF_URL}" "${dest}"; then
+    log "kstuff: download kstuff ${KSTUFF_VERSION}"
+    if download_verified "${KSTUFF_URL}" "${dest}" "${KSTUFF_SHA256}"; then
       kstuff_write_stamp "${dest}"
-      ok "kstuff.elf (kstuff-lite ${KSTUFF_VERSION})"
+      ok "kstuff.elf (kstuff ${KSTUFF_VERSION}, sha256 verified)"
       return 0
     fi
-    warn "download failed, trying submodule build"
+    # The submodule is kstuff-lite v1.11: building it would silently ship
+    # the old kstuff, so stop here.
+    die "kstuff ${KSTUFF_VERSION}: download failed or checksum mismatch"
   fi
 
   if [[ -d "${KSTUFF_SOURCE_DIR}" ]]; then
