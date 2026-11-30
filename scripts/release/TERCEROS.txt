@@ -50,21 +50,15 @@ de NeoHEN (GPL-3.0). / are part of NeoHEN (GPL-3.0).
 También dentro de NeoHEN.elf / Also inside NeoHEN.elf
 -----------------------------------------------------
 
-kstuff-dr 1.15 test3-stable (kstuff-lite + fpkg 12.xx-13.xx)
-  EchoStretch, ArkSama, Drakmor, Fuuko, sleirsgoevy y colaboradores
-  Código / Source: https://github.com/EchoStretch/kstuff-lite
-  Binario / Binary: Discord de Drakmor; copia sin modificar en
-    https://github.com/kagemonster87/kstuff-lite-dr/releases/tag/1.15-Test3
-  SHA-256: 6c3758c2cc84e3aa7e3c41952371fd04e641647d46d03f8d4bea2ab77c16ecf5
-  Versión de pruebas (pre-release).
-  Su repositorio no declara una licencia (solo su cargador, de John
-  Törnblom, es GPL-3.0 o posterior). Se incluye como lo hacen OnionHEN y
-  etaHEN; si sus autores lo piden, se retirará. Lleva dentro BearSSL (MIT)
-  e ISA-L crypto (BSD-3-Clause), avisos más abajo.
-  Its repository declares no license (only its loader, by John Törnblom,
-  is GPL-3.0 or later). It is included the way OnionHEN and etaHEN include
-  it; it will be removed if its authors ask. It contains BearSSL (MIT) and
-  ISA-L crypto (BSD-3-Clause), notices below.
+kstuff-ng v1.00 (fpkg 12.00-13.60)
+  EchoStretch, drakmor, ArkSama, AsakuraFuuko, sleirsgoevy y colaboradores
+  Licencia / License: GPL-3.0
+  Código / Source: https://github.com/EchoStretch/kstuff-ng/tree/v1.00
+  Binario / Binary: https://github.com/EchoStretch/kstuff-ng/releases/tag/v1.00
+  SHA-256: bcd6374418c96c1c52cee0bc2d1940e45d997e4ecd4f81ef032db65ca9aa195c
+  Lleva dentro BearSSL (MIT) e ISA-L crypto (BSD-3-Clause), avisos más
+  abajo. / It contains BearSSL (MIT) and ISA-L crypto (BSD-3-Clause),
+  notices below.
 
 OnionHEN (aydencharles y colaboradores) y etaHEN (LightningMods y
 colaboradores), GPL-3.0: la base de NeoHEN. / the base of NeoHEN.

@@ -32,7 +32,7 @@ GPLv3.
 | Área | NeoHEN |
 |---|---|
 | Reposo | La Toolbox vuelve sola cuando el menú lleva 30 s estable. El original la reinyecta a los 10 s de despertar, y en 13.42 eso reiniciaba el menú y lo dejaba bloqueado cerca de un minuto. Tres modos: `stable` (por defecto), `manual` y `original`. |
-| Un solo fichero | `NeoHEN.elf` lleva dentro kstuff-lite, ShadowMount+, ftpsrv, nanoDNS, NeoWEB y el servicio de temas. En el primer arranque los escribe en `/data/neohen/payloads` y los lanza en orden; en los siguientes, solo los lanza. No hay que descargar, copiar ni renombrar nada. |
+| Un solo fichero | `NeoHEN.elf` lleva dentro kstuff-ng, ShadowMount+, ftpsrv, nanoDNS, NeoWEB y el servicio de temas. En el primer arranque los escribe en `/data/neohen/payloads` y los lanza en orden; en los siguientes, solo los lanza. No hay que descargar, copiar ni renombrar nada. |
 | Tú decides | Un payload que sustituyas o borres se queda como lo dejaste. Un `kstuff.elf` en `/data/neohen/` sustituye al que va dentro, y si ya hay un kstuff en marcha no se toca. |
 | ShadowMount+ | Se usa el payload de su autor sin modificar, con un vigilante que comprueba su hook tras el reposo y cada minuto, y puede relanzarlo. |
 | NeoWEB | Página web y servicio HTTP en la consola (puerto 8686), sin app en el PC: panel, biblioteca, payloads, ficheros, Instalar (PKG mediante ShadowMount+), tienda de apps, temas, homebrew, ajustes y actualizaciones de NeoHEN. Ver [web/README.md](web/README.md). |
@@ -250,7 +250,7 @@ Dentro de `NeoHEN.elf`, sin modificar:
 | [ShadowMount+](https://github.com/drakmor/ShadowMountPlus) | 1.7beta12 | GPL-3.0 |
 | [ftpsrv](https://github.com/ps5-payload-dev/ftpsrv) | v0.21.1 | GPL-3.0 |
 | [nanoDNS](https://github.com/drakmor/nanoDNS) | 0.4 | GPL-3.0 |
-| [kstuff-lite](https://github.com/EchoStretch/kstuff-lite) (kstuff-dr) | 1.15 test3-stable | sin declarar |
+| [kstuff-ng](https://github.com/EchoStretch/kstuff-ng) | v1.00 | GPL-3.0 |
 
 Los tres primeros están fijados por URL y SHA-256 en
 `scripts/release/payloads.lock`. NeoWEB y el servicio de temas son de

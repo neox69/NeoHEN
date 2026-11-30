@@ -17,12 +17,11 @@ STUB_MISSING=0
 INIT_SUBMODULES=0
 FORCE_DOWNLOAD=0
 
-# kstuff-dr 1.15 test3-stable (Drakmor/ArkSama/EchoStretch): fpkg on 12.xx-13.xx.
-# Distributed on Drakmor's Discord; this GitHub mirror serves the same bytes
-# (checked against a copy got from Discord links), and the build refuses anything else.
-KSTUFF_VERSION="dr-1.15-test3-stable"
-KSTUFF_URL="https://github.com/kagemonster87/kstuff-lite-dr/releases/download/1.15-Test3/kstuff-1.15-dr-test3-stable.elf"
-KSTUFF_SHA256="6c3758c2cc84e3aa7e3c41952371fd04e641647d46d03f8d4bea2ab77c16ecf5"
+# kstuff-ng v1.00 (EchoStretch, GPL-3.0): firmware 1.00-13.60, fpkg on
+# 12.00-13.60. Official release; the build refuses any other bytes.
+KSTUFF_VERSION="ng-v1.00"
+KSTUFF_URL="https://github.com/EchoStretch/kstuff-ng/releases/download/v1.00/kstuff.elf"
+KSTUFF_SHA256="bcd6374418c96c1c52cee0bc2d1940e45d997e4ecd4f81ef032db65ca9aa195c"
 KSTUFF_SOURCE_DIR="${TP}/kstuff-lite"
 # Real release blob is hundreds of KB+; stubs are tiny markers.
 KSTUFF_MIN_BYTES=65536

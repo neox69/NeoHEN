@@ -32,7 +32,7 @@ Licensed under GPLv3.
 | Area | NeoHEN |
 |---|---|
 | Rest Mode | The Toolbox comes back by itself once the home screen has been stable for 30 s. Upstream re-injects 10 s after waking, which on 13.42 restarted the home screen and froze it for about a minute. Three modes: `stable` (default), `manual`, `original`. |
-| One file | `NeoHEN.elf` carries kstuff-lite, ShadowMount+, ftpsrv, nanoDNS, NeoWEB and the theme service. On first boot it writes them to `/data/neohen/payloads` and starts them in order; on later boots it just starts them. Nothing to download, copy or rename. |
+| One file | `NeoHEN.elf` carries kstuff-ng, ShadowMount+, ftpsrv, nanoDNS, NeoWEB and the theme service. On first boot it writes them to `/data/neohen/payloads` and starts them in order; on later boots it just starts them. Nothing to download, copy or rename. |
 | Your choices win | A payload you replace or delete stays the way you left it. A `kstuff.elf` in `/data/neohen/` overrides the embedded one, and a kstuff that is already running is left alone. |
 | ShadowMount+ | Used as the author's unmodified payload, with a watchdog that checks its hook after Rest Mode and every minute, and can relaunch it. |
 | NeoWEB | A web page and HTTP service on the console (port 8686), no PC app needed: dashboard, library, payloads, files, Install (PKG through ShadowMount+), app store, themes, homebrew, NeoHEN settings and updates. See [web/README.md](web/README.md). |
@@ -245,7 +245,7 @@ Inside `NeoHEN.elf`, unmodified:
 | [ShadowMount+](https://github.com/drakmor/ShadowMountPlus) | 1.7beta12 | GPL-3.0 |
 | [ftpsrv](https://github.com/ps5-payload-dev/ftpsrv) | v0.21.1 | GPL-3.0 |
 | [nanoDNS](https://github.com/drakmor/nanoDNS) | 0.4 | GPL-3.0 |
-| [kstuff-lite](https://github.com/EchoStretch/kstuff-lite) (kstuff-dr) | 1.15 test3-stable | none declared |
+| [kstuff-ng](https://github.com/EchoStretch/kstuff-ng) | v1.00 | GPL-3.0 |
 
 The first three are pinned by URL and SHA-256 in
 `scripts/release/payloads.lock`. NeoWEB and the theme service are NeoHEN's
